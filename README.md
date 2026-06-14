@@ -44,4 +44,4 @@ This project presents an interactive Sales Performance Dashboard developed using
 
 ## Author
 
-Aguidi Monday William
+Aguidi Monday Tayo William
